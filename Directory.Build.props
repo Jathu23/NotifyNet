@@ -12,8 +12,8 @@
 
     <!-- Repository -->
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://github.com/YOUR_GITHUB_USERNAME/NotifyNet</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/YOUR_GITHUB_USERNAME/NotifyNet</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Jathu23/NotifyNet</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Jathu23/NotifyNet</PackageProjectUrl>
 
     <!-- Discovery -->
     <PackageTags>notification;email;sms;in-app;push;multi-tenant;aspnetcore;dotnet;notifynet</PackageTags>

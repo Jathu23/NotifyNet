@@ -19,6 +19,9 @@ obj/
 .DS_Store
 Thumbs.db
 
+# Internal docs — not for public repo
+TECHNICAL.md
+
 # Secrets — never commit real credentials
 **/appsettings.Development.json
 **/appsettings.Local.json
