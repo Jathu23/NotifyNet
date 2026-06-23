@@ -1,6 +1,7 @@
 <Project>
   <PropertyGroup>
-    <Authors>NotifyNet</Authors>
+    <Authors>Jathushan23</Authors>
+    <Copyright>Copyright © 2026 Jathushan23</Copyright>
     <PackageVersion>1.0.0</PackageVersion>
     <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <Nullable>enable</Nullable>
