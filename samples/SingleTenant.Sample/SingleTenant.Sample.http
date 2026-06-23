@@ -1,0 +1,6 @@
+@SingleTenant.Sample_HostAddress = http://localhost:5234
+
+GET {{SingleTenant.Sample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\NotifyNet\NotifyNet.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="4.17.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Description>SMTP email provider for NotifyNet using MailKit. Plug in SMTP (Gmail, Outlook, custom) as the email delivery channel. Supports per-tenant credentials and test mode.</Description>
+  </PropertyGroup>
+
+</Project>

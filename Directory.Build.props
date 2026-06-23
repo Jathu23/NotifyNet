@@ -1,0 +1,29 @@
+<Project>
+  <PropertyGroup>
+    <Authors>NotifyNet</Authors>
+    <PackageVersion>1.0.0</PackageVersion>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- License -->
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <!-- Repository -->
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/YOUR_GITHUB_USERNAME/NotifyNet</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/YOUR_GITHUB_USERNAME/NotifyNet</PackageProjectUrl>
+
+    <!-- Discovery -->
+    <PackageTags>notification;email;sms;in-app;push;multi-tenant;aspnetcore;dotnet;notifynet</PackageTags>
+
+    <!-- README shown on NuGet.org package page -->
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <!-- Include root README.md in every package -->
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

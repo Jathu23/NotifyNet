@@ -1,0 +1,6 @@
+@MultiTenant.Sample_HostAddress = http://localhost:5066
+
+GET {{MultiTenant.Sample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

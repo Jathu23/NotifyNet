@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/MultiTenant.Sample/MultiTenant.Sample.csproj" />
+    <Project Path="samples/SingleTenant.Sample/SingleTenant.Sample.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/NotifyNet.EFCore/NotifyNet.EFCore.csproj" />
+    <Project Path="src/NotifyNet.Hangfire/NotifyNet.Hangfire.csproj" />
+    <Project Path="src/NotifyNet.SendGrid/NotifyNet.SendGrid.csproj" />
+    <Project Path="src/NotifyNet.Smtp/NotifyNet.Smtp.csproj" />
+    <Project Path="src/NotifyNet.TextLk/NotifyNet.TextLk.csproj" />
+    <Project Path="src/NotifyNet/NotifyNet.csproj" />
+  </Folder>
+  <Folder Name="/test-api/">
+    <Project Path="test-api/TestApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NotifyNet.IntegrationTests/NotifyNet.IntegrationTests.csproj" />
+    <Project Path="tests/NotifyNet.UnitTests/NotifyNet.UnitTests.csproj" />
+  </Folder>
+</Solution>
